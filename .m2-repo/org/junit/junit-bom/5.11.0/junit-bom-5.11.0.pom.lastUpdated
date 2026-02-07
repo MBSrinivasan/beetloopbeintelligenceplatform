@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Jan 29 16:34:36 IST 2026
+@default-central-https\://repo.maven.apache.org/maven2/.lastUpdated=1769684676239
+https\://repo.maven.apache.org/maven2/.error=Could not transfer artifact org.junit\:junit-bom\:pom\:5.11.0 from/to central (https\://repo.maven.apache.org/maven2)\: D\:\\Workspace\\beetloop-im-marketresearchservice\\.m2-repo\\org\\junit\\junit-bom\\5.11.0\\junit-bom-5.11.0.pom.7151651245016200639.tmp.13391494497998683247.tmp
